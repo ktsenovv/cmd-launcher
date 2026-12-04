@@ -5,10 +5,10 @@
 
 <h1>:page_facing_up: Description <a href="#-cmd-launcher" title="Go to Navigation">[↑]</a></h1>
 
-* This application can summon cmd.exe in the folder where you place it with just pressing "<b>ENTER</b>" button after you launch it.
+* This application can launch `cmd.exe` in the folder where you place it by simply pressing "<b>ENTER</b>" after starting it.
 
-* The second function is to start console applications directly in his interface, what that mean is, if you rename it to "<b>_targetappname.exe</b>" it will act as the console application to which you rename it.
-<br /><br /><b>EXAMPLE:</b> If you rename it to _adb.exe (Android Debug Bridge) it will act the same way as if you use adb.exe in CMD, but you don't need to enter every time "adb devices", just "devices" and it will know that you are using adb automaticaly.
+* The second function allows you to run console applications directly through its interface. To do this, simply rename the executable to "<b>_targetappname.exe</b>", and it will automatically act as the console application specified by its name.
+<br /><br /><b>EXAMPLE:</b> If you rename it to `_adb.exe` (Android Debug Bridge), it will work just like running `adb.exe` in CMD. However, instead of typing `adb devices` every time, you can simply type `devices`, and the application will automatically recognize that you are using ADB.
 
 <br />
 
